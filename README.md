@@ -8,7 +8,7 @@ Squadron starts Claude Code without `--chrome`, so its agents have no `mcp__clau
 2. Install this extension in Squadron and allow it.
 3. Start or restart an agent: agents already running keep their command line.
 
-With Chrome closed or the extension not connected, agents start as usual; a Chrome tool then answers that the browser extension is not connected.
+With Chrome closed, agents start as usual; a Chrome tool then answers that the browser extension is not connected.
 
 ## What it asks Squadron for
 
