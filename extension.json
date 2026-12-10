@@ -1,6 +1,6 @@
 {
   "id": "chrome",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "squadron": ">=0.38.0",
   "api": 1,
   "name": { "en": "Claude in Chrome", "fr": "Claude in Chrome" },
