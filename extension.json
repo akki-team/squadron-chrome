@@ -1,8 +1,9 @@
 {
   "id": "chrome",
-  "version": "0.1.0",
-  "squadron": ">=0.38.0",
+  "version": "0.2.0",
+  "squadron": ">=0.47.0",
   "api": 1,
+  "logo": "logo.svg",
   "name": { "en": "Claude in Chrome", "fr": "Claude in Chrome" },
   "description": {
     "en": "Starts every agent with --chrome, so it can drive your Chrome through the Claude in Chrome extension.",
