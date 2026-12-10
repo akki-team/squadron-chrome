@@ -6,7 +6,7 @@
   "name": { "en": "Claude in Chrome", "fr": "Claude in Chrome" },
   "description": {
     "en": "Starts every agent with --chrome, so it can drive your Chrome through the Claude in Chrome extension.",
-    "fr": "Lance chaque agent avec --chrome, pour qu'il pilote votre Chrome avec l'extension Claude in Chrome."
+    "fr": "Lance chaque agent avec --chrome, pour qu’il pilote votre Chrome avec l’extension Claude in Chrome."
   },
   "contributes": { "args": ["--chrome"] }
 }
